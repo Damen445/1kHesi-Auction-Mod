@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "onekhesi_auction",
+  "version": "${version}",
+  "name": "1kHesi Auction Mod",
+  "description": "Client-side auction browser, and price tracker for DonutSMP.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.onekhesi.auction.client.AuctionClient"] },
+  "mixins": ["onekhesi.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
